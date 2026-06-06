@@ -155,9 +155,7 @@ payments    → { orderId, amount, paymentMethod, paymentStatus, transactionDate
 
 Order:   Pending → Processing → Shipped → Delivered → Cancelled
 
-Payment: Pending → Paid → Refunded
-
-→ Failed
+Payment: Pending → Paid → Refunded → Failed
 
 Sync Rules:
 
