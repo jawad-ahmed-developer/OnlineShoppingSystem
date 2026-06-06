@@ -154,12 +154,19 @@ payments    → { orderId, amount, paymentMethod, paymentStatus, transactionDate
 ## 🔄 Order & Payment Lifecycle
 
 Order:   Pending → Processing → Shipped → Delivered → Cancelled
+
 Payment: Pending → Paid → Refunded
+
 → Failed
+
 Sync Rules:
+
 Order Cancelled  →  Payment Paid    becomes Refunded
+
 Order Cancelled  →  Payment Pending becomes Failed
+
 Payment Refunded →  Order           becomes Cancelled
+
 Payment Failed   →  Order           becomes Pending
 
 ---
@@ -167,8 +174,11 @@ Payment Failed   →  Order           becomes Pending
 ## 🏗️ Architecture
 
 UI Layer        →  Swing panels + dialogs
+
 Service Layer   →  Business logic + validation + sync rules
+
 Repository Layer→  MongoDB Java Driver operations
+
 Config Layer    →  Atlas connection singleton
 
 All database credentials are externalized to `config.properties` and excluded from version control.
