@@ -129,6 +129,15 @@ On first launch the app will prompt to load sample data automatically. Alternati
 
 > Dashboard · Users · Products · Orders · Reports
 
+<img width="1920" height="1092" alt="image" src="https://github.com/user-attachments/assets/5109b736-fa17-456f-84b4-9936bf49940b" />
+
+<img width="1900" height="1102" alt="image" src="https://github.com/user-attachments/assets/d50c0cff-2cd7-4d21-8888-0515ab93f3e9" />
+
+<img width="1890" height="1077" alt="image" src="https://github.com/user-attachments/assets/c099091e-a5ee-4724-b98a-b21b84209192" />
+
+<img width="1910" height="1092" alt="image" src="https://github.com/user-attachments/assets/846018f9-0156-4185-a33f-a4a8cc11bbac" />
+
+<img width="1896" height="1084" alt="image" src="https://github.com/user-attachments/assets/cb727418-f2a9-45c2-a853-bf06aafa10e4" />
 
 ---
 
