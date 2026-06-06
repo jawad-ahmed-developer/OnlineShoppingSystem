@@ -129,7 +129,6 @@ On first launch the app will prompt to load sample data automatically. Alternati
 
 > Dashboard · Users · Products · Orders · Reports
 
-*(Add screenshots here)*
 
 ---
 
