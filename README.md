@@ -136,11 +136,17 @@ On first launch the app will prompt to load sample data automatically. Alternati
 ## 📦 Collections Schema
 
 users       → { name, email, password, phone, role, address{} createdAt }
+
 categories  → { name, description }
+
 products    → { name, description, price, stock, categoryId, brand, tags[], specifications{}, createdAt }
+
 carts       → { userId, items[{ productId, name, price, quantity }], totalAmount }
+
 orders      → { userId, products[], shippingAddress{}, status, totalAmount, orderedAt }
+
 reviews     → { userId, productId, rating, comment, createdAt }
+
 payments    → { orderId, amount, paymentMethod, paymentStatus, transactionDate } 
 
 ---
