@@ -37,11 +37,16 @@ A full-stack desktop application built with **Java Swing** and **MongoDB Atlas**
 
 src/main/java/com/shop/
 ├── config/          # MongoDB connection (singleton)
+
 ├── model/           # POJO classes matching Atlas schema
+
 ├── repository/      # Raw MongoDB operations per collection
+
 ├── service/         # Business logic and validation
+
 ├── ui/              # Swing panels and MainFrame
 │   └── dialogs/     # Add/Edit modal dialogs
+
 └── util/            # UIConstants, UIUtils, DataSeeder
 
 ---
