@@ -122,12 +122,6 @@ Or run `Main.java` directly from IntelliJ.
 
 On first launch the app will prompt to load sample data automatically. Alternatively click **🌱 Seed Sample Data** in the sidebar.
 
-### Demo Credentials
-
-| Role | Email | Password |
-|---|---|---|
-| Admin | ali@example.com | pass123 |
-| Customer | sara@example.com | pass123 |
 
 ---
 
